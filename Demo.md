@@ -1,3 +1,10 @@
+# GAS CONTROL SYSTEM
+Este es un demo del sistema web realizado para Gas Central Matagalpa.
+
+Autores Intelectuales:
+* [Lenin José Cabrera Aguilar](https://www.linkedin.com/in/lenin-cabrera-221631233/)
+* Isaac Arteta Urbina
+
 ## Home Module
 ![img5](https://user-images.githubusercontent.com/42497264/157100475-c4cf41c9-eb05-4ef5-b97b-485891da7447.png)
 
